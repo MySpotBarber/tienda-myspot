@@ -107,7 +107,7 @@
   .apropos { background:radial-gradient(760px 420px at 18% 30%, #221b0f 0%, transparent 65%); }
   .apropos .wrap { display:grid; grid-template-columns:1fr 1.1fr; gap:48px; align-items:center; }
   .duo { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-  .duo img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:6px; }
+  .duo img { width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:6px; }
   .duo img:last-child { margin-top:32px; }
   .apropos h2 { font-size:clamp(1.9rem,4vw,2.6rem); margin:8px 0 16px; }
   .apropos p { color:#d0cbc1; }
@@ -213,6 +213,10 @@
     .service .voir-coupes { order:9; flex-basis:100%; } .service .btn-svc { order:8; }
     .service .carte-titre { flex:1; }
     .service p { flex-basis:100%; order:3; }
+    .services.carrousel { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:12px; margin:0 -20px; padding:4px 20px 14px; scroll-padding:0 20px; scrollbar-width:none; }
+    .services.carrousel::-webkit-scrollbar { display:none; }
+    .services.carrousel .service { flex:0 0 84%; scroll-snap-align:start; align-content:flex-start; }
+    p.glisse { display:block; }
     .chiffres b { font-size:1.5rem; }
     .galerie { gap:8px; }
     .galerie img { aspect-ratio:1/1; }
@@ -296,3 +300,6 @@
 .barbier .travaux li:hover img { transform:scale(1.08); }
 .travaux-lien { display:inline-block; margin-top:12px; font-size:.78rem; color:var(--or); text-decoration:none; letter-spacing:.5px; }
 .travaux-lien:hover { text-decoration:underline; }
+
+/* Indication de glissement (carrousel des services, accueil mobile) */
+.glisse { display:none; text-align:center; font-size:.78rem; letter-spacing:1px; text-transform:uppercase; color:#8a6a30; margin:-6px 0 12px; }
