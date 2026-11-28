@@ -303,4 +303,7 @@
 
 /* Indication de glissement (carrousel des services, accueil mobile) */
 .glisse { display:none; text-align:center; font-size:.78rem; letter-spacing:1px; text-transform:uppercase; color:#8a6a30; margin:-6px 0 12px; }
-.entete-page p.fil a { color:var(--or, #c9a45c); text-decoration:underline; text-underline-offset:3px; }
+.choix-equipe { display:flex; gap:10px; margin-top:20px; flex-wrap:wrap; }
+.choix-equipe a { padding:9px 20px; border:1px solid var(--or); border-radius:999px; color:var(--or); font-size:.82rem; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; transition:background .2s,color .2s; }
+.choix-equipe a:hover, .choix-equipe a:focus-visible { background:var(--or); color:var(--noir); }
+#barbiers, #coiffeuses { scroll-margin-top:90px; }
