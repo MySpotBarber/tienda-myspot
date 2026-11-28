@@ -285,3 +285,14 @@
   .galerie figcaption span { color:var(--or); font-weight:600; }
   .galerie figcaption span::before { content:"· "; color:var(--gris); font-weight:400; }
   @media (max-width:600px) { .galerie figcaption { font-size:.72rem; padding-top:5px; } }
+
+/* Réalisations sous chaque coiffeuse */
+.travaux { padding:0 18px 18px; border-top:1px solid #ffffff10; margin-top:auto; }
+.travaux-titre { margin:14px 0 10px; font-size:.7rem; letter-spacing:2px; text-transform:uppercase; color:var(--or); }
+.travaux ul { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:6px; }
+.travaux li { border-radius:4px; overflow:hidden; }
+.barbier .travaux img { aspect-ratio:1; height:auto; transition:transform .4s var(--ease); }
+.barbier:hover .travaux img { transform:none; }
+.barbier .travaux li:hover img { transform:scale(1.08); }
+.travaux-lien { display:inline-block; margin-top:12px; font-size:.78rem; color:var(--or); text-decoration:none; letter-spacing:.5px; }
+.travaux-lien:hover { text-decoration:underline; }
