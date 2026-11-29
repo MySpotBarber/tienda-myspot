@@ -46,7 +46,7 @@
       timer=setInterval(function(){
         var b=document.querySelector('.booksy-widget-button');
         if(b){clearInterval(timer);timer=null;clearBusy();b.click();voirDialog();}
-        else if(++n>26){clearInterval(timer);timer=null;clearBusy();window.location.href=a.href;}
+        else if(++n>66){clearInterval(timer);timer=null;clearBusy();window.location.href=a.href;}
       },150);
     });
   });

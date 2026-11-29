@@ -307,3 +307,48 @@
 .choix-equipe a { padding:9px 20px; border:1px solid var(--or); border-radius:999px; color:var(--or); font-size:.82rem; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; transition:background .2s,color .2s; }
 .choix-equipe a:hover, .choix-equipe a:focus-visible { background:var(--or); color:var(--noir); }
 #barbiers, #coiffeuses { scroll-margin-top:90px; }
+
+/* ===== 2026-11-29 : héro salon, pied de page, infos pratiques, équipe mobile ===== */
+.hero-salon { background:#0e0e0e; min-height:clamp(560px,80vh,780px); display:flex; align-items:center; }
+.hero-salon .hero-fond { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:62% 55%; }
+.hero-salon::after { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(90deg,#0d0d0df5 0%,#0d0d0de0 34%,#0d0d0d8c 62%,#0d0d0d40 100%), linear-gradient(0deg,#0d0d0d 0%,transparent 28%); }
+.hero-salon .wrap { position:relative; z-index:1; grid-template-columns:1fr; width:100%; }
+.hero-salon .wrap > div { max-width:640px; }
+.hero-salon h1 { text-shadow:0 2px 24px #000a; }
+.hero-salon .note { width:max-content; max-width:100%; margin-top:22px; color:#e6e1d7; text-decoration:none; }
+.hero-salon .note:hover b, .hero-salon .note:focus-visible b { color:var(--or); }
+.hero-salon .note span:last-child { border-bottom:1px solid #ffffff33; padding-bottom:2px; }
+.service.vedette .ico { background:#262626; border:1px solid var(--or); }
+.fixe { transition:transform .35s var(--ease), opacity .35s var(--ease); }
+.fixe.cache-fixe { transform:translateY(140%); opacity:0; pointer-events:none; }
+footer .wrap { grid-template-columns:1.2fr .9fr 1.2fr .9fr; }
+footer li a { text-decoration:none; }
+footer .copy a { color:var(--gris); text-decoration:underline; text-underline-offset:3px; }
+.infos-pratiques { background:#101010; }
+.infos-pratiques .tete h2 { color:var(--blanc); }
+.ip-grille { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.ip { background:var(--noir2); border:1px solid #ffffff14; border-radius:6px; padding:22px 20px; }
+.ip b { color:var(--or); font-size:.8rem; letter-spacing:1.6px; text-transform:uppercase; }
+.ip p { margin-top:8px; color:#d9d4ca; font-size:.93rem; line-height:1.55; }
+@media (max-width:900px) {
+  footer .wrap { grid-template-columns:1fr 1fr; }
+  .ip-grille { grid-template-columns:1fr 1fr; }
+}
+@media (max-width:600px) {
+  .hero-salon { display:block; min-height:0; }
+  .hero-salon .hero-fond { position:relative; height:210px; object-position:74% 50%; }
+  .hero-salon::after { bottom:auto; height:210px; background:linear-gradient(0deg,#0e0e0e 0%,#0e0e0e00 55%); }
+  .hero-salon .wrap { padding-top:14px; }
+  .services.carrousel .service { align-self:flex-start; }
+  .ip-grille { grid-template-columns:1fr; }
+  #barbiers { grid-template-columns:1fr 1fr; gap:10px; }
+  #barbiers .barbier img { aspect-ratio:1/1; }
+  #barbiers .bas { flex-direction:column; align-items:stretch; padding:10px 10px 12px; gap:8px; }
+  #barbiers .carte-titre { font-size:.86rem; letter-spacing:.5px; overflow-wrap:anywhere; }
+  #barbiers .bas .btn { width:100%; text-align:center; padding:9px 6px; font-size:.7rem; }
+}
+.texte-legal .wrap { max-width:760px; }
+.texte-legal h2 { font-size:1.3rem; margin:28px 0 8px; }
+.texte-legal h2:first-child { margin-top:0; }
+.texte-legal p { color:#3a3631; line-height:1.65; }
+.info a.en-ligne { display:inline; }
