@@ -315,9 +315,9 @@
 .hero-salon .wrap { position:relative; z-index:1; grid-template-columns:1fr; width:100%; }
 .hero-salon .wrap > div { max-width:640px; }
 .hero-salon h1 { text-shadow:0 2px 24px #000a; }
-.hero-salon .note { width:max-content; max-width:100%; margin-top:22px; color:#e6e1d7; text-decoration:none; }
-.hero-salon .note:hover b, .hero-salon .note:focus-visible b { color:var(--or); }
-.hero-salon .note span:last-child { border-bottom:1px solid #ffffff33; padding-bottom:2px; }
+.hero a.note { width:max-content; max-width:100%; margin-top:22px; color:#e6e1d7; text-decoration:none; }
+.hero a.note:hover b, .hero a.note:focus-visible b { color:var(--or); }
+.hero a.note span:last-child { border-bottom:1px solid #ffffff33; padding-bottom:2px; }
 .service.vedette .ico { background:#262626; border:1px solid var(--or); }
 .fixe { transition:transform .35s var(--ease), opacity .35s var(--ease); }
 .fixe.cache-fixe { transform:translateY(140%); opacity:0; pointer-events:none; }
