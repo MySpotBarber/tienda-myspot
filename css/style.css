@@ -362,3 +362,14 @@ footer .copy a { color:var(--gris); text-decoration:underline; text-underline-of
   .services.carrousel .service .btn-svc, .services.carrousel .service .voir-coupes { order:0; flex:none; }
   .services.carrousel .service .ico, .services.carrousel .service .carte-titre, .services.carrousel .service .prix { flex:none; }
 }
+/* Accueil mobile : grille 2 x 2 compacte (remplace le carrousel) */
+@media (max-width:600px) {
+  .services.carrousel.accueil { display:grid; grid-template-columns:1fr 1fr; grid-auto-rows:1fr; gap:10px; overflow:visible; margin:0; padding:0; }
+  .services.carrousel.accueil .service { padding:12px 12px 14px; gap:4px; }
+  .services.carrousel.accueil .service .photo-svc { width:calc(100% + 24px); margin:-12px -12px 8px; aspect-ratio:1/1; }
+  .services.carrousel.accueil .service .ico, .services.carrousel.accueil .service .btn-svc, .services.carrousel.accueil .service p { display:none; }
+  .services.carrousel.accueil .service .carte-titre { font-size:.98rem; line-height:1.15; flex:1 1 auto; }
+  .services.carrousel.accueil .service .prix { font-size:1.25rem; }
+  .services.carrousel.accueil .service .voir-coupes { font-size:.7rem; letter-spacing:.6px; }
+  p.glisse.accueil-glisse { display:none; }
+}
