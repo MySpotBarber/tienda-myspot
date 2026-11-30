@@ -242,11 +242,6 @@
 
 <a class="btn btn-or fixe" href="/equipe">Réserver maintenant</a>
 <script>
-(function(){var b=document.querySelector('.fixe'),a=document.querySelector('.hero .actions');
-if(!b||!a||!('IntersectionObserver' in window))return;b.classList.add('cache-fixe');
-new IntersectionObserver(function(e){var r=e[0];b.classList.toggle('cache-fixe',r.isIntersecting||r.boundingClientRect.top>0);}).observe(a);})();
-</script>
-<script>
   if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
   if (!location.hash) { window.scrollTo(0, 0); window.addEventListener('pageshow', function(){ window.scrollTo(0, 0); }); }
 </script>

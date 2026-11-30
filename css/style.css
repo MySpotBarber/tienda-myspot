@@ -373,3 +373,8 @@ footer .copy a { color:var(--gris); text-decoration:underline; text-underline-of
   .services.carrousel.accueil .service .voir-coupes { font-size:.7rem; letter-spacing:.6px; }
   p.glisse.accueil-glisse { display:none; }
 }
+/* Barre Réserver mobile : ancrée en bas, pleine largeur, ne cache jamais le contenu */
+@media (max-width:600px) {
+  .fixe { left:0; right:0; bottom:0; border-radius:0; box-shadow:none; justify-content:center; padding:14px 16px calc(14px + env(safe-area-inset-bottom)); border-top:1px solid #00000022; transform:none !important; opacity:1 !important; pointer-events:auto !important; transition:none; }
+  body:has(.fixe) { padding-bottom:calc(56px + env(safe-area-inset-bottom)); }
+}
