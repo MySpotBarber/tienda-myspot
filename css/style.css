@@ -381,3 +381,6 @@ footer .copy a { color:var(--gris); text-decoration:underline; text-underline-of
 /* Mobile : la barre du logo reste en haut de la page (ne suit plus le scroll) */
 @media (max-width:900px) { header.nav { position:relative; } }
 .apropos p + p { margin-top:12px; }
+.btn-wa { background:#25D366; color:#0b2e17; display:inline-flex; align-items:center; gap:8px; }
+.btn-wa:hover { background:#1ebe5a; }
+.btn-wa .ico-wa { width:18px; height:18px; flex:none; }
