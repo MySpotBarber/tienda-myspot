@@ -1,9 +1,8 @@
 /* Suivi des clics importants (réservation et téléphone) pour Google Analytics, le pixel Meta et PostHog. */
 (function(){
   function envoyer(nom, params){
-    window.dataLayer = window.dataLayer || [];
+    /* Sans consentement (js/temoins.js), aucun de ces outils n'existe : rien n'est envoyé. */
     if (typeof window.gtag === 'function') { window.gtag('event', nom, params); }
-    else { window.dataLayer.push(Object.assign({event: nom}, params)); }
     if (typeof window.fbq === 'function') {
       window.fbq('track', nom === 'clic_telephone' ? 'Contact' : 'Schedule', params);
     }

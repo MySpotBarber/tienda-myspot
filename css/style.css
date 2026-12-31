@@ -384,3 +384,14 @@ footer .copy a { color:var(--gris); text-decoration:underline; text-underline-of
 .btn-wa { background:#25D366; color:#0b2e17; display:inline-flex; align-items:center; gap:8px; }
 .btn-wa:hover { background:#1ebe5a; }
 .btn-wa .ico-wa { width:18px; height:18px; flex:none; }
+
+/* Bandeau des témoins (js/temoins.js) */
+.temoins { position:fixed; left:14px; right:14px; bottom:14px; z-index:120; max-width:760px; margin:0 auto; background:#0d0d0d; color:var(--blanc); border:1px solid var(--or); border-radius:6px; padding:18px 20px; box-shadow:0 10px 30px #000c; display:flex; align-items:center; gap:18px; font-size:.9rem; }
+.temoins:focus { outline:none; }
+.temoins a { color:var(--or); text-decoration:underline; text-underline-offset:3px; }
+.temoins-choix { display:flex; gap:10px; flex:none; }
+.temoins .btn { padding:12px 18px; font-family:inherit; }
+.lien { background:none; border:0; padding:0; font:inherit; color:inherit; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
+.lien:hover { color:var(--or); }
+@media (max-width:640px) { .temoins { flex-direction:column; align-items:stretch; gap:14px; padding:16px; } .temoins-choix .btn { flex:1; } }
+@media print { .temoins { display:none; } }
